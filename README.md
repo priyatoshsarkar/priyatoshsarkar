@@ -44,10 +44,10 @@ I am a passionate **Java Developer** and **Full-Stack enthusiast**, currently wo
 ---
 
 ## 🏆 Certifications
-- **Core Java Bootcamp: From Zero to Hero (Udemy, 2025)**  
-- **Java to Develop Programming Skills (Udemy)**  
-- **SQL Complete Bootcamp: From Basics to Advanced + SQL Interview Prep (Udemy)**  
-- **Data Structures and Algorithms (DSA) (Udemy)**  
+- **[Core Java Bootcamp: From Zero to Hero (Udemy, 2025)](https://www.udemy.com/certificate/UC-7ca3829a-cf57-4884-b891-a5622ff92e6c/)**  
+- **[Java to Develop Programming Skills (Udemy)](https://www.udemy.com/certificate/UC-d16dd4a4-cc3e-4dc7-8cff-4ec78242709c)**  
+- **[SQL Complete Bootcamp From Basics to Advanced SQL Interview (Udemy)](https://www.udemy.com/certificate/UC-41d99e1e-d149-49f7-9424-ac69d209bd56)**  
+- **[Data Structures and Algorithms (DSA) (Udemy)](https://www.udemy.com/certificate/UC-eff7a583-864b-493d-9366-58f16895d534)**  
 - **[HackerRank Java Certificate](https://www.hackerrank.com/certificates/2694838b3cd9)**  
 
 ---

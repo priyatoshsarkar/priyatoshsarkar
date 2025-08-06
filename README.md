@@ -1,5 +1,4 @@
-## Hi there 👋
-# Hi there, I'm Deb 👋
+# Hi there, I'm Priyatosh Sarkar 👋
 
 ## 🚀 About Me
 I am a passionate Java Developer and Full-Stack enthusiast, currently working on building scalable web applications using **Spring Boot** and **React**. I love problem-solving, clean architecture, and learning new technologies.
@@ -7,10 +6,10 @@ I am a passionate Java Developer and Full-Stack enthusiast, currently working on
 ---
 
 ## 🛠️ Skills
-- **Languages:** Java, JavaScript, SQL, HTML, CSS  
-- **Frameworks:** Spring Boot, Spring Security, React, Redux  
+- **Languages:** Java (Core Java, OOP, Collections, Multithreading,Advance Java, JDBC), C, JavaScript, SQL, HTML, CSS , Basic Python  
+- **Frameworks:** Spring Boot, Spring Security, Hibernate 
 - **Database:** MySQL, PostgreSQL  
-- **Tools & Platforms:** Git, GitHub, Maven, Postman, Docker  
+- **Tools & Platforms:** Git, GitHub, Maven, Postman  
 
 ---
 
@@ -27,17 +26,25 @@ I am a passionate Java Developer and Full-Stack enthusiast, currently working on
 ---
 
 ## 💼 Experience
-- **Java Developer Intern** – *[Company Name]* (MM YYYY – MM YYYY)  
-  Worked on building APIs, integrating Spring Security, and optimizing database queries.
-
+- **Web Developer | Sector V , Kolkata** - *[Euphoria Genx]* (06 2022 – 07 2022)
+  Assisted in the design and development of responsive websites
+ using HTML, CSS, and JavaScript.Contributed to the backend
+ integration and dynamic content management using Java and
+ MySQL.
+- **Data Analytics and Visualization | Newtown, Kolkata** – *[Webel Fujisoftvara]* (09 2024 – 10 2024)  
+   Created interactive dashboards to represent trends and KPIs using
+ tools like Excel and Power BI. Gained hands-on experience in
+ interpreting datasets to drive actionable insights.
 ---
 
 ## 🎓 Education
-- **B.Tech / B.Sc / MCA in [Your Stream]** – *[University Name]* (YYYY – YYYY)
-
+- **B.Tech in [Computer Science and Engineering]** – *[Global Institute of Management and Technology]* (2022 – 2025)
+- **Diploma in [Computer Science and Technology]** – *[Elite Institute of Engineering & Management]* (2020 – 2022)
+- **12th (Higher Secondary) in** – *[Debagram SA Vidyapith]* (2019 – 2020)
+- **10th (Secondary) in** – *[Debagram SA Vidyapith]* (2017 – 2018)  
 ---
 
 ## 📫 Connect With Me
-- **Email:** your.email@example.com  
-- **LinkedIn:** [linkedin.com/in/yourprofile](https://linkedin.com/in/yourprofile)  
-- **GitHub:** [github.com/yourusername](https://github.com/yourusername)
+- **Email:** priyatoshsarkar7@gmail.com.  
+- **LinkedIn:** www.linkedin.com/in/priyatosh-sarkar.  
+- **GitHub:** https://github.com/priyatoshsarkar.
